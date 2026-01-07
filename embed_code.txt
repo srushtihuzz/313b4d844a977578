@@ -1,0 +1,8 @@
+Video URL:
+https://srushtihuzz.github.io/player/?list=https://raw.githubusercontent.com/srushtihuzz/313b4d844a977578/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://srushtihuzz.github.io/player/?list=https://raw.githubusercontent.com/srushtihuzz/313b4d844a977578/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/whMkyHkH/Chhota-Bheem-S09-E427-Jaggu-aur-Daddu-576p-Voot-Kids-WEB-DL-AAC2-0-x264-Dead-Toons-thumbnail.jpg
